@@ -142,9 +142,6 @@ def generate_urls(
     else:
         key = identifier
 
-    if dwca_root_path is None:
-        dwca_root_path = tempfile.mkdtemp()
-
     # download darwin core archive
     dwca_root_path = Path(dwca_root_path)
     dwca_root_path.mkdir(parents=True, exist_ok=True)

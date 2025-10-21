@@ -59,9 +59,9 @@ def dwca_generator(
             hashed_url = hashlib.sha1(url.encode("utf-8")).hexdigest()
 
             if label is not None:
-                output_label = str(row.data.get(gbifqualname + label))
-            else:
                 output_label = row.data
+            else:
+                output_label = str(row.data.get(gbifqualname + label))
 
             yield {
                 "url": url,
